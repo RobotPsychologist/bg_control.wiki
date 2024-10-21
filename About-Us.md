@@ -64,3 +64,6 @@ Anton Ryavkin is a mathematics undergraduate student at the University of Waterl
 
 #### Tony Chan
 [Tony Chan](https://www.linkedin.com/in/tony-chan-a871a1254/) is a Computer Engineering student at the University of Waterloo with experience in full-stack development for healthcare systems, AI, and machine learning. He has a strong track record in building scalable systems, integrating complex technologies, and solving technical challenges. Tony is passionate about using technology to make a meaningful impact, especially in improving and saving people's lives.
+
+#### Rebecca Ma
+[Rebecca Ma](https://www.linkedin.com/in/r-ma/) is a Computer Engineering Master's student at the University of Waterloo. Her research is in ML, particularly on the robustness of AI models. Previously, she completed her undergraduate degree in Biomedical Engineering (also at UWaterloo), which contributed to her interest in joining this project and exploring the intersection of healthcare and technology.
