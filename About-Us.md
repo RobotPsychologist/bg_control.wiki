@@ -67,3 +67,6 @@ Anton Ryavkin is a mathematics undergraduate student at the University of Waterl
 
 #### Rebecca Ma
 [Rebecca Ma](https://www.linkedin.com/in/r-ma/) is a Computer Engineering Master's student at the University of Waterloo. Her research is in ML, particularly on the robustness of AI models. Previously, she completed her undergraduate degree in Biomedical Engineering (also at UWaterloo), which contributed to her interest in joining this project and exploring the intersection of healthcare and technology.
+
+#### Julia Zhu
+[Julia Zhu](https://www.linkedin.com/in/julia-liya-zhu/) is a computer science student at the University of Waterloo, driven to make a real impact in people’s lives. She is excited to bring in her skills in machine learning and software development to the team!
