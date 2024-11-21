@@ -52,9 +52,16 @@ The following questions were summarized and condensed using ChatGPT from the sou
 ### 3. Diet and Nutrition
 
 * How do glycemic index, food weight, and macronutrient composition affect blood glucose levels?
+> These all significantly impact how the food will change your blood glucose levels! 
+> 1. The glycemic index is how fast your body will absorb carbohydrates into your bloodstream, so if you're experiencing hypoglycemia, you may desire a high-glycemic food. If you're eating high-glycemic index foods generally, though, you may want to be careful not to have too much and/or make sure you take your bolus with plenty of time before you begin eating because your bolus insulin will take 40 minutes to reach peak activity.
+> 2. Food weight: The greater the food weight, the more carbs you eat (if the meal contains carbs). The more carbs, the higher your blood sugar will go; therefore, the more insulin you need to take!
+> 3. Macronutrients: These can have some pretty weird effects that non-T1Ds are quite surprised by. The more significant the proportion of fibre in the meal, the lower the overall meal glycemic index will be. So, more fibre dramatically slows down the absorption of carbohydrates and makes it easier to manage your blood sugar. High-fat and protein meals can slow down the absorption of carbs, but then they can cause a delayed blood sugar spike hours later. We also need to be careful about alcohol because this dramatically increases the chances of nocturnal hypoglycemic events due to the adverse effects of alcohol on the liver. Alcohol causes your liver to not secrete as much of its stored sugar into your bloodstream when you are sleeping for up to 48 hours.
 * What are the best foods for managing hypoglycemia, hyperglycemia, or maintaining stable blood glucose levels?
+> Generally, eating moderate amounts of carbohydrates with high levels of fibre is the best strategy for managing blood sugar levels. Moderate amounts of carbohydrates mean it's less likely that you're way out of range if your carb estimate is a bit off. Smaller carb amounts translate to smaller error amounts. High fibre helps because it smooths out the blood glucose curve and slows down the rapid absorption of carbohydrates.
 * How can meal timing and macronutrient composition influence insulin dosing and glucose spikes?
+> This is a tricky thing to learn, especially if you're not a "numbers person," but it can significantly improve your TIR around mealtime. This is one of the projects we're working on with the Blood Glucose Control AI Design team. We hope to make these insights accessible to people with our causal modelling project. We love the interactive diabetes educational tool [InsuLearn](http://ddi.ucsd.edu/insulearn/graphs-menu.html) for demonstrating how bolus timing impacts blood glucose levels.
 * Are there plans to incorporate the full nutrient profile of meals (e.g., fats, protein, fiber) into diabetes management tools?
+> Yes! This is the way things are moving the challenge, though diabetics already need to track too many things in their day-to-day lives, so part of what Gluroo is trying to do is make this tracking as easy as possible by automating some of the logging around mealtime with their AI tools.
 
 ### 4. Lifestyle and External Factors
 
