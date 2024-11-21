@@ -1,6 +1,6 @@
 # Frequently Asked Questions
 
-The following questions were summarized and condensed using ChatGPT from the source of over 60 questions from our trial application period. 
+The following questions were summarized and condensed using ChatGPT from the source of over 60 questions from our trial application period. The answers are based on the personal experience of one or two T1Ds and **are not medical advice**. If you're interested in a management practice discussed below, please consult a medical professional before changing your lifestyle. 
 
 ## Diabetes Management and Lifestyle
 ### 1. Blood Glucose Monitoring and Fluctuations
@@ -9,7 +9,7 @@ The following questions were summarized and condensed using ChatGPT from the sou
 
 > The 1A and 1B factors that cause extreme fluctuations are insulin and carbohydrate intake.
 > The secondary factors are protein, fat, fibre, and exercise.
-> There are many, many things that impact blood sugar levels though, see DiaTribe's [42 Factors That Affect Blood Glucose?! A Surprising Update](https://diatribe.org/diabetes-management/42-factors-affect-blood-glucose-surprising-update).
+> Many other things impact blood sugar levels, though; see DiaTribe's [42 Factors That Affect Blood Glucose?! A Surprising Update](https://diatribe.org/diabetes-management/42-factors-affect-blood-glucose-surprising-update).
 
 * How do continuous glucose monitor (CGM) readings differ from fingerstick data, and how can these discrepancies be minimized?
 
@@ -36,7 +36,10 @@ The following questions were summarized and condensed using ChatGPT from the sou
 ### 2. Insulin Management
 
 * What is the difference between basal and bolus insulin, and how are they used together for optimal blood glucose control?
+> **Basal insulin** is the long-lasting insulin you typically take once daily. It lasts anywhere from 24 to 48 hours (depending on the type) and is utilized in your body at a constant rate. So, if you take 24 units of basal insulin daily with a 24-hour kind, your body can expect to use 1 unit/hour. This insulin is meant to keep you level and makes your bolus insulin easier to use/more effective.
+> **Bolus insulin** Bolus means a large single dose of medicine. So, in the context of insulin, it's a large, fast-acting dose of insulin that your body will absorb quite rapidly. Most bolus insulins today will start to peak in absorption around 40 to 60 minutes after your dose and be entirely processed by your body in 5 hours. Typically, bolus insulin is used for meal time. The amount of bolus insulin you take depends on your insulin sensitivity and the number of carbs you are about to consume. 
 * How does insulin sensitivity vary throughout the day, and what are the implications for dosing strategies?
+> Everyone is different, for some people it can vary a lot, some people it is not noticeable. You need to try to learn this with your diabetes educator or endocrinologist. Most people tend to use insulin dosing tables, and they can adjust their [insulin sensitivity factor](https://www.uhn.ca/PatientsFamilies/Health_Information/Health_Topics/Documents/How_to_Adjust_Correction_Factor_Insulin_Sensitivity.pdf) for different times of the day to figure out the correct insulin dosing. 
 * What strategies are most effective for timing insulin doses in relation to meals and activities?
 * Are there established guidelines or tools to fine-tune insulin dosages based on individual factors?
 
