@@ -9,15 +9,27 @@ The following questions were summarized and condensed using ChatGPT from the sou
 
 > The 1A and 1B factors that cause extreme fluctuations are insulin and carbohydrate intake.
 > The secondary factors are protein, fat, fibre, and exercise.
-> There are many, many things that impact blood sugar levels though, see DiaTribe's [42 Factors That Affect Blood Glucose?! A Surprising Update](https://diatribe.org/diabetes-management/42-factors-affect-blood-glucose-surprising-update)
+> There are many, many things that impact blood sugar levels though, see DiaTribe's [42 Factors That Affect Blood Glucose?! A Surprising Update](https://diatribe.org/diabetes-management/42-factors-affect-blood-glucose-surprising-update).
 
 * How do continuous glucose monitor (CGM) readings differ from fingerstick data, and how can these discrepancies be minimized?
 
+> There is a lot of information about this question on the National Institute of Health's page on [Continuous Glucose Monitoring](https://www.niddk.nih.gov/health-information/diabetes/overview/managing-diabetes/continuous-glucose-monitoring).
+> The quick answer is that they are usually quite close, but because CGMs are measuring your interstitial fluid, so there is a delay. 
+> The CGM lags what your actual current blood sugar is, and the fingerprick measures your blood sugar, so there is no delay. If your blood sugar changes rapidly, it can be quite far off sometimes, but only briefly (~20 minutes is the longest delay, but the technology is improving and closing that gap). 
+> If you want to understand the in-depth technical differences, then you need to start reading about MARD: [Benefits and Limitations of MARD as a Performance Parameter for Continuous Glucose Monitoring in the Interstitial Space](https://journals.sagepub.com/doi/10.1177/1932296819855670)
 
 * How does the rate of blood glucose change impact hypoglycemia or hyperglycemia management, and are there thresholds for intervention?
-* How can hourly trends or patterns in blood glucose levels be used to optimize insulin dosing and dietary planning?
-* What does glucose variability indicate about long-term health outcomes, and how can it be managed effectively?
+> The faster your blood sugar changes, the harder it is to control because we're trying to keep it in such a tight window. We want to avoid the roller coasters and have calm and slow ups and downs, ideally. When your blood glucose is moving fast, the challenge is that you do need to intervene, but you are much more likely to over/underestimate how much the intervention could be. 
 
+> For hypoglycemia, the intervention is eating sugar to prevent the low; that's the most important because hypoglycemia presents the most immediate danger. You typically consume the most widely available [rapidly absorbing sugar dextrose](https://en.wikipedia.org/wiki/Smarties_(tablet_candy)). If my hypo is from activity or basal drift, I only take sugar once I'm below 3.9 mmol/L. If my hypo is coming from a meal because I took too much rapid-acting insulin, then I will take sugar even if I'm in the 3.9-5.5 mmol/L range if it is dropping quickly. You learn some intuition around this as you get better at managing.
+
+> For hyperglycemia, We also want to avoid extreme highs (> 13.3 mmol) quickly because that can cause many serious immediate adverse side effects. If I'm rising really fast because I didn't take enough rapid-acting insulin from a meal, I might take more bolus insulin even when I'm still in range (8.0 - 10 mmol/L). Any time I'm stuck above 10 mmol/L but below 13.3 I will either do some light exercise to speed up my insulin absorption or take correction doses to bring back into the 3.9-10 mmol/L range.
+
+* How can hourly trends or patterns in blood glucose levels be used to optimize insulin dosing and dietary planning?
+> The more habitual you are, the easier it is to manage your blood glucose. People have different insulin sensitivity at different times of the day, and learning how your body responds to insulin at these different times can have considerable benefits in the quality of your management and how much you can stay in range. It's very challenging for many people to do this, though, and we need to remember that sometimes, being too focused on this can have worse effects if it increases the likelihood of [diabetes distress](https://professional.diabetes.org/sites/default/files/media/ada_mental_health_workbook_chapter_3.pdf). 
+
+* What does glucose variability indicate about long-term health outcomes, and how can it be managed effectively?
+> There is still lot of research to be done in terms of understanding how [glycemic variability](https://www.e-dmj.org/journal/view.php?doi=10.4093/dmj.2015.39.4.273) (beyond time in range) increases the likelihood of the most common adverse diabetic health events like diabetic retinopathy (blindness), kidney disease, and neuropathy. My current understanding is that glycemic variability strongly correlates with time in range, so how much of the adverse health outcomes are caused by the rapid changes versus just being out of range? I don't think the causal effects have been fully teased out yet but with the wide spread adoption of CGMs, I think we're going to get a lot more answers to those type of questions in the coming years. 
 
 ***
 
