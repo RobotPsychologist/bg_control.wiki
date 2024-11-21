@@ -87,7 +87,7 @@ The following questions were summarized and condensed using ChatGPT from the sou
 
 
 
-
+# Delete below this, below is an old draft.
 For now, this is a working document aggregating all of the questions we get from our trial period. We will begin merging similar questions together and organizing them into categories as we go. 
 
 1. How do you know beforehand when to take insulin? Especially on times where you are forced to go off schedule, such as traveling on flights? Is it mostly instinct, or can you somehow predict beforehand when and how your BGL will fluctuate?
