@@ -1,12 +1,19 @@
 # Frequently Asked Questions
 
+The following questions were summarized and condensed using ChatGPT from the source of our 60 questions from our trial application period. 
+
+## Diabetes Management and Lifestyle
 ## 1. Blood Glucose Monitoring and Fluctuations
 
 * What are the main factors that cause extreme fluctuations in blood glucose levels for T1D patients?
+
 * How do continuous glucose monitor (CGM) readings differ from fingerstick data, and how can these discrepancies be minimized?
 * How does the rate of blood glucose change impact hypoglycemia or hyperglycemia management, and are there thresholds for intervention?
 * How can hourly trends or patterns in blood glucose levels be used to optimize insulin dosing and dietary planning?
 * What does glucose variability indicate about long-term health outcomes, and how can it be managed effectively?
+
+
+***
 
 ## 2. Insulin Management
 
@@ -22,36 +29,39 @@
 * How can meal timing and macronutrient composition influence insulin dosing and glucose spikes?
 * Are there plans to incorporate the full nutrient profile of meals (e.g., fats, protein, fiber) into diabetes management tools?
 
-## 4. Technology and Predictive Modeling
+## 4. Lifestyle and External Factors
+
+* How do stress, sleep, and exercise affect blood glucose levels in T1D management?
+* How does alcohol consumption impact glucose levels, and what strategies can help manage these changes?
+* Are there trends in blood glucose fluctuations related to seasonal, lifestyle, or environmental factors?
+
+## 5. Challenges in T1D Management
+
+* What are the biggest pain points for people with T1D in managing their condition?
+* What misconceptions about T1D do non-diabetics commonly have?
+* How does T1D affect day-to-day life, and what extra considerations must be made?
+
+## 6. Broader Context and Future Directions
+
+* How do cultural, socioeconomic, and genetic factors influence diabetes management?
+* Are there regional differences (e.g., North America vs. Europe/Asia) in diabetes prevalence or management strategies?
+* What does the future of T1D management look like (e.g., artificial pancreas, advanced monitoring systems)?
+
+## Diabetes Technology and Research
+## 7. Technology and Predictive Modeling
 
 * How reliable are automated insulin dosing systems, and what improvements are being made?
 * Can models predict blood glucose levels based on glycemic index, food weight, and other factors?
 * How can historical data and real-time monitoring be used to create alerts or recommendations for better diabetes management?
 * What advancements are being made in visualizing connections between insulin, food, and glucose trends?
 
-## 5. Lifestyle and External Factors
-
-* How do stress, sleep, and exercise affect blood glucose levels in T1D management?
-* How does alcohol consumption impact glucose levels, and what strategies can help manage these changes?
-* Are there trends in blood glucose fluctuations related to seasonal, lifestyle, or environmental factors?
-
-## 6. Challenges in T1D Management
-
-* What are the biggest pain points for people with T1D in managing their condition?
-* What misconceptions about T1D do non-diabetics commonly have?
-* How does T1D affect day-to-day life, and what extra considerations must be made?
-
-## 7. Data Quality and Analysis
+## 8. Data Quality and Analysis
 
 * How should missing or inconsistent data (e.g., skipped meals, missing BGL readings) be addressed?
 * How can duplicate or unclear entries in data logs be handled for more accurate analysis?
 * What additional data could improve diabetes management systems, and how diverse is the current dataset?
 
-## 8. Broader Context and Future Directions
 
-* How do cultural, socioeconomic, and genetic factors influence diabetes management?
-* Are there regional differences (e.g., North America vs. Europe/Asia) in diabetes prevalence or management strategies?
-* What does the future of T1D management look like (e.g., artificial pancreas, advanced monitoring systems)?
 
 
 
