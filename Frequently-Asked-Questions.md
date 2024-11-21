@@ -66,8 +66,12 @@ The following questions were summarized and condensed using ChatGPT from the sou
 ### 4. Lifestyle and External Factors
 
 * How do stress, sleep, and exercise affect blood glucose levels in T1D management?
+> Exercise is the most significant thing impacting blood glucose levels outside of diet and insulin.
+> Stress and sleep also have a significant impact. They may be two sides of the same coin. Unsurprisingly, poor stress and sleep management make it more challenging to keep your numbers in range. 
 * How does alcohol consumption impact glucose levels, and what strategies can help manage these changes?
+> Alcohol is one of the most dangerous things a T1D patient can consume if they do not do so in moderation. Nocturnal hypoglycemia is the leading cause of death for T1Ds below the age of 40. This is because of the effects that alcohol can have on your liver by stopping it from secreting glucose into your bloodstream while sleeping. This is one of the AI models the Blood Glucose Control team is trying to develop: probabilistic forecasting for nocturnal hypoglycemia. You need to be very careful if you're having more than, say, two alcoholic beverages in a day. Every person is different though even one drink may be too many for those sensitive to these effects.
 * Are there trends in blood glucose fluctuations related to seasonal, lifestyle, or environmental factors?
+> Yes! We recommend reading: [42 Factors That Affect Blood Glucose?! A Surprising Update](https://diatribe.org/diabetes-management/42-factors-affect-blood-glucose-surprising-update).
 
 ### 5. Challenges in T1D Management
 
