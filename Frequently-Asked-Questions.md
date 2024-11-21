@@ -7,9 +7,9 @@ The following questions were summarized and condensed using ChatGPT from the sou
 
 * What are the main factors that cause extreme fluctuations in blood glucose levels for T1D patients?
 
-`The 1A and 1B factors that cause extreme fluctuations are insulin and carbohydrate intake. `
-`The secondary factors are protein, fat, fibre, and exercise.`
-`There are many, many things that impact blood sugar levels though, see DiaTribe's [42 Factors That Affect Blood Glucose?! A Surprising Update](https://diatribe.org/diabetes-management/42-factors-affect-blood-glucose-surprising-update)`
+> The 1A and 1B factors that cause extreme fluctuations are insulin and carbohydrate intake.
+> The secondary factors are protein, fat, fibre, and exercise.
+> There are many, many things that impact blood sugar levels though, see DiaTribe's [42 Factors That Affect Blood Glucose?! A Surprising Update](https://diatribe.org/diabetes-management/42-factors-affect-blood-glucose-surprising-update)
 
 * How do continuous glucose monitor (CGM) readings differ from fingerstick data, and how can these discrepancies be minimized?
 
