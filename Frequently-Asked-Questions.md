@@ -49,6 +49,8 @@ The following questions were summarized and condensed using ChatGPT from the sou
 * Are there established guidelines or tools to fine-tune insulin dosages based on individual factors?
 > There are many; the best resource for learning about everything is with your diabetes educator or books like [Think Like a Pancreas](https://www.amazon.ca/Think-Like-Pancreas-Practical-Insulin-Completely/dp/0738215147). The number one game changer for me was starting to track all of my meals, which is very challenging if you aren't using an app like Gluroo (full disclosure: I am a consultant for Gluroo, but the app has been fantastic for me, it improved my TIR even though my honeymoon phase is ending, and I'd use it even if I were fired tomorrow! :p).
 
+***
+
 ### 3. Diet and Nutrition
 
 * How do glycemic index, food weight, and macronutrient composition affect blood glucose levels?
@@ -63,6 +65,8 @@ The following questions were summarized and condensed using ChatGPT from the sou
 * Are there plans to incorporate the full nutrient profile of meals (e.g., fats, protein, fiber) into diabetes management tools?
 > Yes! This is the way things are moving the challenge, though diabetics already need to track too many things in their day-to-day lives, so part of what Gluroo is trying to do is make this tracking as easy as possible by automating some of the logging around mealtime with their AI tools.
 
+***
+
 ### 4. Lifestyle and External Factors
 
 * How do stress, sleep, and exercise affect blood glucose levels in T1D management?
@@ -72,6 +76,8 @@ The following questions were summarized and condensed using ChatGPT from the sou
 > Alcohol is one of the most dangerous things a T1D patient can consume if they do not do so in moderation. Nocturnal hypoglycemia is the leading cause of death for T1Ds below the age of 40. This is because of the effects that alcohol can have on your liver by stopping it from secreting glucose into your bloodstream while sleeping. This is one of the AI models the Blood Glucose Control team is trying to develop: probabilistic forecasting for nocturnal hypoglycemia. You need to be very careful if you're having more than, say, two alcoholic beverages in a day. Every person is different though even one drink may be too many for those sensitive to these effects.
 * Are there trends in blood glucose fluctuations related to seasonal, lifestyle, or environmental factors?
 > Yes! We recommend reading: [42 Factors That Affect Blood Glucose?! A Surprising Update](https://diatribe.org/diabetes-management/42-factors-affect-blood-glucose-surprising-update).
+
+***
 
 ### 5. Challenges in T1D Management
 
@@ -83,6 +89,8 @@ The following questions were summarized and condensed using ChatGPT from the sou
 * How does T1D affect day-to-day life, and what extra considerations must be made?
 > T1D is like the creepy stalker from [Every Breath You Take - The Police](https://www.youtube.com/watch?v=OMOGaugKpzs)! It feels like I never go more than 15-20 minutes without thinking about it. You think about it when you wake up, before you go to sleep, every meal, every snack, every bit of exercise, you always need to have sugar on you, you can't forget your insulin at home or you aren't eating that day, you need to make sure you sugar isn't low when you drive or else you get charge with a DUI, it dictates your decision making for nearly every aspect of your life.
 
+***
+
 ### 6. Broader Context and Future Directions
 
 * How do cultural, socioeconomic, and genetic factors influence diabetes management?
@@ -92,6 +100,8 @@ The following questions were summarized and condensed using ChatGPT from the sou
 * What does the future of T1D management look like (e.g., artificial pancreas, advanced monitoring systems)?
 > We all hope for the cure! But it has become a meme in diabetes culture that the cure is always five years away because it has been five years away for the last 70 years. I think the work we're doing here with the Blood Glucose Control AI Design team could lay the foundation for a closed-loop artificial pancreas that leads to 100% TIR for all T1Ds. That would be my dream accomplishment! There are also [smart insulins](https://www.nature.com/articles/d41586-024-03357-7) that could effectively be a cure. I think "smart insulins" are the most promising in the near term, an insulin that becomes more active as blood sugar rises but then reduces activity as blood sugar falls. I imagine just giving myself one injection per week and wearing a [non-invasive glucose-monitoring watch](https://www.nature.com/articles/s44172-024-00194-4),or a [painless minimally-invasive microneedle patch](https://uwaterloo.ca/news/global-futures/painless-diabetes-patch-horizon) would essentially be a "technological cure" compared to what we deal with now it would feel like a cure. 
 
+***
+
 ## Diabetes Technology and Research
 ### 7. Technology and Predictive Modeling
 
@@ -99,6 +109,8 @@ The following questions were summarized and condensed using ChatGPT from the sou
 * Can models predict blood glucose levels based on glycemic index, food weight, and other factors?
 * How can historical data and real-time monitoring be used to create alerts or recommendations for better diabetes management?
 * What advancements are being made in visualizing connections between insulin, food, and glucose trends?
+
+***
 
 ### 8. Data Quality and Analysis
 
@@ -110,7 +122,7 @@ The following questions were summarized and condensed using ChatGPT from the sou
 > The most significant thing is having improved exercise tracking and alcohol tracking for the reasons mentioned above. 
 > Because this is an open-source project and diversity information leads to personal identification risks, the Blood Glucose Control AI Design Team will not have access to data beyond age and sex for our current studies. It is essential to consider this in future work with broader, well-funded studies, but unfortunately, we do not have the capabilities to measure it at this time.
 
-
+***
 
 # Delete below this, below is an old draft.
 For now, this is a working document aggregating all of the questions we get from our trial period. We will begin merging similar questions together and organizing them into categories as we go. 
