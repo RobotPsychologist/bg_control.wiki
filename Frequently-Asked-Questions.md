@@ -106,9 +106,14 @@ The following questions were summarized and condensed using ChatGPT from the sou
 ### 7. Technology and Predictive Modeling
 
 * How reliable are automated insulin dosing systems, and what improvements are being made?
+> I'm not an expert on this one, but I think they make management much more accessible for people who are struggling with the older Multiple Daily Injection (MDI) method. It's easier for children. They are quite reliable but still come with their own unique set of issues. One of the nicest things about them is that you don't experience hyperglycemia at night as often because if you're drifting out of range they can automatically start secreting small doses of insulin when you're sleeping. 
 * Can models predict blood glucose levels based on glycemic index, food weight, and other factors?
+> Yes they can! Unfortunately, there's still plenty of room for improvement, and that's something the Blood Glucose Control AI Design Team is looking to improve on.
 * How can historical data and real-time monitoring be used to create alerts or recommendations for better diabetes management?
+> Historical data is one of the most important ways to improve your TIR around mealtime. This is because you can go back and see what you did last time you had a similar meal. How much insulin did I take? What was the outcome? Having a great logger like Gluroo makes this process much simpler because you can search for your past meals. Gluroo already has a real-time alerting system where you or your loved ones will get an automated phone call when you're experiencing hypoglycemia during sleep. We can also work on ways of predicting when hypoglycemic events are happening earlier so that we can warn and alter PWDs earlier.
+
 * What advancements are being made in visualizing connections between insulin, food, and glucose trends?
+> One of my favourite examples is the one done by [UC San Diego's Diabetes Design Initiative called InsuLearn](http://ddi.ucsd.edu/insulearn/). I'm sure this is an active area of research but it is not my area of expertise. Of course all of the diabetes management apps are looking for ways to improve on this.
 
 ***
 
