@@ -86,8 +86,11 @@ The following questions were summarized and condensed using ChatGPT from the sou
 ### 6. Broader Context and Future Directions
 
 * How do cultural, socioeconomic, and genetic factors influence diabetes management?
+> This is a significant concern along many facets of the disease. 
 * Are there regional differences (e.g., North America vs. Europe/Asia) in diabetes prevalence or management strategies?
+> 
 * What does the future of T1D management look like (e.g., artificial pancreas, advanced monitoring systems)?
+> We all hope for the cure! But it has become a meme in diabetes culture that the cure is always five years away because it has been five years away for the last 70 years. I think the work we're doing here with the Blood Glucose Control AI Design team could lay the foundation for a closed-loop artificial pancreas that leads to 100% TIR for all T1Ds. That would be my dream accomplishment! There are also [smart insulins](https://www.nature.com/articles/d41586-024-03357-7) that could effectively be a cure. I think "smart insulins" are the most promising in the near term, an insulin that becomes more active as blood sugar rises but then reduces activity as blood sugar falls. I imagine just giving myself one injection per week and wearing a [non-invasive glucose-monitoring watch](https://www.nature.com/articles/s44172-024-00194-4),or a [painless minimally-invasive microneedle patch](https://uwaterloo.ca/news/global-futures/painless-diabetes-patch-horizon) would essentially be a "technological cure" compared to what we deal with now it would feel like a cure. 
 
 ## Diabetes Technology and Research
 ### 7. Technology and Predictive Modeling
