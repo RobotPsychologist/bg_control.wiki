@@ -103,11 +103,12 @@ The following questions were summarized and condensed using ChatGPT from the sou
 ### 8. Data Quality and Analysis
 
 * How should missing or inconsistent data (e.g., skipped meals, missing BGL readings) be addressed?
+> In the real world this is just something we must accept. We're never going to have perfect data and we need to use the existing machine learning techniques to deal with this (or invent new ones). Semi-supervised learning seems to be the way we must go for this project. We also need to accept we won't get 100% perfect models because we don't have 100% perfect data. We need to do the best we can do with what we have.
 * How can duplicate or unclear entries in data logs be handled for more accurate analysis?
+> Duplicate data should probably be removed before training with a data cleaning procedure. However, the efficacy of data cleaning should be evaluated as a hyperparameter setting. If the data cleaning technique is hurting model performance, then we should remove it.
 * What additional data could improve diabetes management systems, and how diverse is the current dataset?
-
-
-
+> The most significant thing is having improved exercise tracking and alcohol tracking for the reasons mentioned above. 
+> Because this is an open-source project and diversity information leads to personal identification risks, the Blood Glucose Control AI Design Team will not have access to data beyond age and sex for our current studies. It is essential to consider this in future work with broader, well-funded studies, but unfortunately, we do not have the capabilities to measure it at this time.
 
 
 
